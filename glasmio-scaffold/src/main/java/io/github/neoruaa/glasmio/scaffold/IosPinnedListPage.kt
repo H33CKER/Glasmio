@@ -524,7 +524,7 @@ fun GlasmioPinnedPage(
     val toolbarHeight = headerInsets.asPaddingValues().calculateTopPadding() + 62.dp
     val contentPadding = remember(toolbarHeight, bottomPadding, bottomPaddingValues) {
         val fixed = PaddingValues(
-            start = IosPageHorizontalPadding, top = toolbarHeight + 10.dp,
+            start = IosPageHorizontalPadding, top = toolbarHeight,
             end = IosPageHorizontalPadding, bottom = bottomPadding + 24.dp,
         )
         if (bottomPaddingValues == null) fixed else object : PaddingValues by fixed {
